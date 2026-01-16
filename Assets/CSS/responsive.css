@@ -1,0 +1,276 @@
+/* Mobile devices (phones, less than 576px) */
+@media (max-width: 575.98px) {
+    .container-main {
+        padding: 10px;
+    }
+
+    .header h1 {
+        font-size: 1.75rem;
+    }
+
+    .header p {
+        font-size: 0.95rem;
+    }
+
+    .converter-card {
+        padding: 20px;
+    }
+
+    .form-select {
+        font-size: 0.9rem;
+        padding: 6px 30px 6px 10px !important;
+    }
+
+    .form-control {
+        font-size: 0.95rem;
+    }
+
+    .swap-btn {
+        width: 40px;
+        height: 40px;
+        font-size: 0.9rem;
+    }
+
+    .convert-btn {
+        padding: 12px 20px;
+        font-size: 1rem;
+    }
+
+    .result-amount {
+        font-size: 2rem;
+    }
+
+    .result-text {
+        font-size: 0.9rem;
+    }
+
+    .rates-table {
+        padding: 15px;
+    }
+
+    .rates-table h3 {
+        font-size: 1.25rem;
+    }
+
+    .table {
+        font-size: 0.85rem;
+    }
+
+    .flag-icon {
+        width: 25px;
+        height: 18px;
+        margin-right: 5px;
+    }
+
+    /* Hide custom cursor on mobile */
+    .cursor,
+    .cursor-follower {
+        display: none;
+    }
+
+    body {
+        cursor: auto !important;
+    }
+}
+
+/* Tablets (576px to 767px) */
+@media (min-width: 576px) and (max-width: 767.98px) {
+    .form-select {
+        font-size: 0.95rem;
+    }
+
+    .swap-btn {
+        width: 45px;
+        height: 45px;
+    }
+
+    .result-amount {
+        font-size: 2.2rem;
+    }
+}
+
+/* Small tablets and large phones (768px to 991px) */
+@media (min-width: 768px) and (max-width: 991.98px) {
+    .converter-card {
+        padding: 25px;
+    }
+
+    .rates-table {
+        padding: 20px;
+    }
+}
+
+/* Desktop adjustments */
+@media (min-width: 992px) {
+    .form-select {
+        min-height: 46px;
+    }
+}
+
+/* Extra large screens */
+@media (min-width: 1400px) {
+    .container-main {
+        max-width: 1320px;
+    }
+}
+
+/* Table responsiveness */
+@media (max-width: 767.98px) {
+    .table-responsive {
+        font-size: 0.85rem;
+    }
+
+    .table td,
+    .table th {
+        padding: 8px 5px;
+    }
+}
+
+/* Print styles */
+@media print {
+    .cursor,
+    .cursor-follower,
+    .swap-btn,
+    .convert-btn,
+    #clear-amount,
+    #reverse-conversion,
+    #save-conversion {
+        display: none;
+    }
+
+    body {
+        background: white;
+    }
+
+    .converter-card,
+    .rates-table {
+        box-shadow: none;
+        border: 1px solid #ddd;
+    }
+}
+
+/* Fix for long currency names in dropdown */
+select.form-select {
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* When dropdown is open, show full text */
+select.form-select:focus option,
+select.form-select option {
+    white-space: normal !important;
+    word-break: break-word;
+}
+
+/* Loading spinner responsive */
+@media (max-width: 575.98px) {
+    .spinner {
+        width: 30px;
+        height: 30px;
+        border-width: 3px;
+    }
+
+    .loading p {
+        font-size: 0.9rem;
+    }
+}
+
+/* Action buttons responsive */
+@media (max-width: 575.98px) {
+    .result-container .btn {
+        font-size: 0.85rem;
+        padding: 6px 12px;
+    }
+
+    .result-container .btn i {
+        font-size: 0.8rem;
+    }
+}
+
+/* Tips section responsive */
+@media (max-width: 767.98px) {
+    .list-group-item {
+        font-size: 0.85rem;
+        padding: 10px;
+    }
+
+    .list-group-item i {
+        font-size: 0.9rem;
+        margin-right: 8px !important;
+    }
+}
+
+/* Footer responsive */
+@media (max-width: 575.98px) {
+    .footer {
+        font-size: 0.8rem;
+        padding: 15px 0;
+    }
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Accessibility improvements */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* Dark mode support (optional) */
+@media (prefers-color-scheme: dark) {
+    /* Add dark mode styles if needed */
+}
+
+/* Fix input group spacing on mobile */
+@media (max-width: 575.98px) {
+    .input-group > * {
+        margin-bottom: 0;
+    }
+}
+
+/* Ensure proper spacing between elements */
+.mb-4 {
+    margin-bottom: 1.5rem !important;
+}
+
+@media (max-width: 767.98px) {
+    .mb-4 {
+        margin-bottom: 1rem !important;
+    }
+}
+
+/* Fix for very long currency names */
+.form-select option {
+    max-width: 100%;
+    overflow-wrap: break-word;
+    white-space: pre-wrap;
+}
+
+/* Improve readability on small screens */
+@media (max-width: 575.98px) {
+    .form-label {
+        font-size: 0.9rem;
+        margin-bottom: 5px;
+    }
+}
+
+/* Ensure buttons don't break layout */
+.btn {
+    word-wrap: break-word;
+    white-space: normal;
+}
+
+/* Currency code emphasis */
+@media (max-width: 575.98px) {
+    .table strong {
+        font-size: 0.85rem;
+    }
+}
